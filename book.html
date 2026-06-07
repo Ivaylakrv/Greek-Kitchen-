@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <title>Често задавани въпроси</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!-- Font Awesome -->
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+  <style>
+
+    body{
+      background-color: #EAF4FF;
+      font-family: Georgia;
+      margin: 0;
+      padding: 0;
+      color: #002244;
+    }
+
+    /* HERO */
+
+    .hero_area{
+      position: relative;
+      height: 50vh;
+      overflow: hidden;
+    }
+
+    .bg-box{
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    .bg-box img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(45%);
+    }
+
+    /* NAVBAR */
+
+    .header_section{
+      padding: 20px 0;
+    }
+
+    .navbar-brand span{
+      color: white;
+      font-size: 38px;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link{
+      color: white !important;
+      font-size: 18px;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link:hover{
+      color: #66b3ff !important;
+    }
+
+    /* HERO TEXT */
+
+    .hero_text{
+      height: 35vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero_text h1{
+      color: white;
+      font-size: 60px;
+      font-weight: bold;
+    }
+
+    .hero_text p{
+      color: white;
+      font-size: 22px;
+      margin-top: 15px;
+    }
+
+    /* FAQ SECTION */
+
+    .faq_section{
+      padding: 80px 0;
+    }
+
+    .faq-box{
+      background-color: white;
+      border-radius: 20px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .faq-box:hover{
+      transform: translateY(-5px);
+    }
+
+    .faq-box h3{
+      color: #001933;
+      font-size: 28px;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    .faq-box p{
+      color: #003366;
+      font-size: 18px;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    /* CONTACT */
+
+    .contact_section{
+      padding-bottom: 80px;
+    }
+
+    .contact-box{
+      background-color: white;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .contact-box h2{
+      text-align: center;
+      color: #001933;
+      font-size: 42px;
+      margin-bottom: 35px;
+      font-weight: bold;
+    }
+
+    .form-control{
+      height: 50px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      font-size: 17px;
+    }
+
+    textarea.form-control{
+      height: 150px;
+      resize: none;
+    }
+
+    .btn-send{
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      padding: 14px 35px;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-send:hover{
+      background-color: #004c99;
+    }
+
+    /* FOOTER */
+
+    .footer_section{
+      background-color: #0066cc;
+      padding: 25px 0;
+      text-align: center;
+    }
+
+    .footer_section p{
+      color: white;
+      margin: 0;
+      font-size: 18px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <div class="hero_area">
+
+    <div class="bg-box">
+      <img src="images/greek.jpg" alt="">
+    </div>
+
+    <!-- HEADER -->
+
+    <header class="header_section">
+
+      <div class="container">
+
+        <nav class="navbar navbar-expand-lg">
+
+          <a class="navbar-brand" href="index.html">
+            <span>Гръцка кухня</span>
+          </a>
+
+          <div class="collapse navbar-collapse">
+
+            <ul class="navbar-nav ml-auto">
+
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Начало</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Ястия</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">Десерти</a>
+              </li>
+
+              <li class="nav-item active">
+                <a class="nav-link" href="book.html">Въпроси</a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </nav>
+
+      </div>
+
+    </header>
+
+    <!-- HERO TEXT -->
+
+    <section class="hero_text">
+
+      <div>
+
+        <p>
+          Научи повече за гръцката кухня
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- FAQ SECTION -->
+
+  <section class="faq_section">
+
+    <div class="container">
+
+      <!-- QUESTION 1 -->
+
+      <div class="faq-box">
+
+        <h3>
+          Какво е фета?
+        </h3>
+
+        <p>
+          Традиционно гръцко сирене,
+          приготвено от овче и козе мляко.
+        </p>
+
+      </div>
+
+      <!-- QUESTION 2 -->
+
+      <div class="faq-box">
+
+        <h3>
+          Какво е мусака?
+        </h3>
+
+        <p>
+          Популярно гръцко ястие с картофи,
+          кайма и сос бешамел.
+        </p>
+
+      </div>
+
+      <!-- QUESTION 3 -->
+
+      <div class="faq-box">
+
+        <h3>
+          Какво е гирос?
+        </h3>
+
+        <p>
+          Месо, сервирано в питка
+          със зеленчуци и сос.
+        </p>
+
+      </div>
+
+      <!-- QUESTION 4 -->
+
+      <div class="faq-box">
+
+        <h3>
+          С какво основно се готви в Гърция?
+        </h3>
+
+        <p>
+          Най-често се използва зехтин.
+        </p>
+
+      </div>
+
+      <!-- QUESTION 5 -->
+
+      <div class="faq-box">
+
+        <h3>
+          Кой е популярен гръцки десерт?
+        </h3>
+
+        <p>
+          Един от най-известните десерти е баклава.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="contact_section">
+
+    <div class="container">
+
+      <div class="contact-box">
+
+        <h2>
+          Контакти
+        </h2>
+
+        <form>
+
+          <input type="text"
+                 class="form-control"
+                 placeholder="Вашето име">
+
+          <input type="email"
+                 class="form-control"
+                 placeholder="Вашият имейл">
+
+          <textarea class="form-control"
+                    placeholder="Вашето съобщение"></textarea>
+
+          <center>
+
+            <button class="btn-send">
+              Изпрати
+            </button>
+
+          </center>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer_section">
+
+    <div class="container">
+
+      <p>
+        Гръцка кухня  2026
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+
+</body>
+
+</html>

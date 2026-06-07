@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Гръцки ястия</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="css/bootstrap.css">
+
+  <style>
+
+    body{
+      background-color: #EAF4FF;
+      color: #002244;
+      font-family: Georgia;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* HERO */
+
+    .hero_area{
+      position: relative;
+      height: 55vh;
+      overflow: hidden;
+    }
+
+    .bg-box{
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    .bg-box img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(55%);
+    }
+
+    /* NAVBAR */
+
+    .header_section{
+      padding: 20px 0;
+    }
+
+    .navbar-brand span{
+      color: white;
+      font-size: 38px;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link{
+      color: white !important;
+      font-size: 18px;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link:hover{
+      color: #66b3ff !important;
+    }
+
+    /* TITLE */
+
+    .menu_title{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 35vh;
+      text-align: center;
+    }
+
+    .menu_title h1{
+      color: white;
+      font-size: 60px;
+      font-weight: bold;
+    }
+
+    .menu_title p{
+      color: white;
+      font-size: 22px;
+      margin-top: 15px;
+    }
+
+    /* MUSAKA SECTION */
+
+    .musaka_section{
+      padding: 90px 0;
+    }
+
+    .musaka-box{
+      background-color: white;
+      border-radius: 20px;
+      padding: 35px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .musaka-box img{
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    .musaka-box h2{
+      color: #001933;
+      font-size: 42px;
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+
+    .musaka-box p{
+      color: #003366;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .musaka-box ul{
+      color: #003366;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* VIDEO */
+
+    .video_section{
+      padding-bottom: 90px;
+    }
+
+    .video-box{
+      background-color: white;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .video-box h2{
+      text-align: center;
+      color: #001933;
+      margin-bottom: 30px;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    iframe{
+      width: 100%;
+      height: 500px;
+      border-radius: 20px;
+    }
+
+    /* FOOTER */
+
+    .footer_section{
+      background-color: #0066cc;
+      text-align: center;
+      padding: 25px 0;
+    }
+
+    .footer_section p{
+      color: white;
+      font-size: 18px;
+      margin: 0;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <div class="hero_area">
+
+    <div class="bg-box">
+      <img src="images/greek.jpg" alt="">
+    </div>
+
+    <!-- HEADER -->
+
+    <header class="header_section">
+
+      <div class="container">
+
+        <nav class="navbar navbar-expand-lg">
+
+          <a class="navbar-brand" href="index.html">
+            <span>Гръцка кухня</span>
+          </a>
+
+          <div class="collapse navbar-collapse">
+
+            <ul class="navbar-nav ml-auto">
+
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Начало</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Ястия</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">Десерти</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="book.html">Флаш карти</a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </nav>
+
+      </div>
+
+    </header>
+
+    <!-- TITLE -->
+
+    <section class="menu_title">
+
+      <div>
+
+        <h1>
+          Гръцка мусака
+        </h1>
+
+        <p>
+          Най-известното традиционно ястие в Гърция
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- MUSAKA SECTION -->
+
+  <section class="musaka_section">
+
+    <div class="container">
+
+      <div class="musaka-box">
+
+        <div class="row align-items-center">
+
+          <!-- IMAGE -->
+
+          <div class="col-md-6">
+
+            <img src="images/moousaka.jpg" alt="Мусака">
+
+          </div>
+
+          <!-- TEXT -->
+
+          <div class="col-md-6">
+
+            <h2>
+              Мусака
+            </h2>
+
+            <p>
+              Мусака е едно от най-популярните
+              ястия в гръцката кухня.
+            </p>
+
+            <p>
+              Приготвя се с картофи,
+              патладжани, кайма и сос бешамел.
+            </p>
+
+            <p>
+              Ястието се пече до получаване
+              на златиста коричка.
+            </p>
+
+            <p>
+              Основни продукти:
+            </p>
+
+            <ul>
+
+              <li>Картофи</li>
+
+              <li>Патладжани</li>
+
+              <li>Кайма</li>
+
+              <li>Домати</li>
+
+              <li>Сос бешамел</li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- VIDEO -->
+
+  <section class="video_section">
+
+    <div class="container">
+
+      <div class="video-box">
+
+        <h2>
+          Видео рецепта
+        </h2>
+
+        <iframe
+          src="video/moussaka.mp4"
+          title="Greek Moussaka"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer_section">
+
+    <div class="container">
+
+      <p>
+        Гръцка кухня  2026
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+
+</body>
+
+</html>

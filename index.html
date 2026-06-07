@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Гръцка кухня</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="css/bootstrap.css">
+
+  <!-- STYLE -->
+  <style>
+
+    body{
+      background-color: #EAF4FF;
+      color: #002244;
+      font-family: Georgia;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* HERO */
+
+    .hero_area{
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .bg-box{
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    .bg-box img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(55%);
+    }
+
+    /* NAVBAR */
+
+    .header_section{
+      padding: 20px 0;
+    }
+
+    .navbar-brand span{
+      color: white;
+      font-size: 38px;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link{
+      color: white !important;
+      font-size: 18px;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link:hover{
+      color: #66b3ff !important;
+    }
+
+    /* HERO TEXT */
+
+    .slider_section{
+      display: flex;
+      align-items: center;
+      height: 80vh;
+    }
+
+    .detail-box h1{
+      color: white;
+      font-size: 60px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .detail-box p{
+      color: white;
+      font-size: 20px;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    /* BUTTON */
+
+    .btn1{
+      background-color: #0066cc;
+      color: white;
+      padding: 14px 35px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn1:hover{
+      background-color: #004c99;
+      color: white;
+      text-decoration: none;
+    }
+
+    /* ABOUT */
+
+    .about_section{
+      background-color: white;
+      padding: 90px 0;
+    }
+
+    .about_section img{
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    .about_section h2{
+      color: #001933;
+      font-size: 42px;
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+
+    .about_section p,
+    .about_section li{
+      color: #003366;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* FOOD SECTION */
+
+    .food_section{
+      padding: 90px 0;
+    }
+
+    .food_section h2{
+      text-align: center;
+      color: #001933;
+      font-size: 45px;
+      margin-bottom: 60px;
+      font-weight: bold;
+    }
+
+    .food_section .box{
+      background-color: #cfe8ff;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: 0.3s;
+      margin-bottom: 30px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .food_section .box:hover{
+      transform: translateY(-10px);
+    }
+
+    .food_section .img-box{
+      padding: 20px;
+      background-color: white;
+    }
+
+    .food_section .img-box img{
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    .food_section .detail-box{
+      padding: 25px;
+    }
+
+    .food_section .detail-box h5{
+      color: #001933;
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .food_section .detail-box p{
+      color: #003366;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    /* FOOTER */
+
+    .footer_section{
+      background-color: #0066cc;
+      text-align: center;
+      padding: 25px 0;
+    }
+
+    .footer_section p{
+      color: white;
+      font-size: 18px;
+      margin: 0;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <div class="hero_area">
+
+    <div class="bg-box">
+      <img src="images/greek.jpg" alt="">
+    </div>
+
+    <!-- HEADER -->
+
+    <header class="header_section">
+
+      <div class="container">
+
+        <nav class="navbar navbar-expand-lg">
+
+          <a class="navbar-brand" href="index.html">
+            <span>Гръцка кухня</span>
+          </a>
+
+          <div class="collapse navbar-collapse">
+
+            <ul class="navbar-nav ml-auto">
+
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Начало</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Ястия</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">Десерти</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="book.html">Флаш карти</a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </nav>
+
+      </div>
+
+    </header>
+
+    <!-- SLIDER -->
+
+    <section class="slider_section">
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-7">
+
+            <div class="detail-box">
+
+              <h1>
+                Добре дошли в света на гръцката кухня
+              </h1>
+
+              <p>
+                Гръцката кухня е една от най-известните средиземноморски кухни.
+                Тя е богата на зехтин, сирене фета, пресни зеленчуци,
+                морски дарове и невероятни десерти.
+              </p>
+
+              <a href="menu.html" class="btn1">
+                Виж ястията
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- ABOUT -->
+
+  <section class="about_section">
+
+    <div class="container">
+
+      <div class="row align-items-center">
+
+        <div class="col-md-6">
+
+          <img src="images/salad.jpg" alt="">
+
+        </div>
+
+        <div class="col-md-6">
+
+          <h2>
+            За гръцката кухня
+          </h2>
+
+          <p>
+            Гръцката кухня е емблематична средиземноморска кулинарна традиция,
+            основана на зехтин, пшеница и вино.
+          </p>
+
+          <p>
+            Тя използва пресни зеленчуци, билки, риба и месо
+            и е известна със своя богат вкус.
+          </p>
+
+          <ul>
+
+            <li>Зехтин и маслини</li>
+
+            <li>Сирене фета</li>
+
+            <li>Мусака и сувлаки</li>
+
+            <li>Баклава и ревани</li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOD -->
+
+  <section class="food_section">
+
+    <div class="container">
+
+      <h2>
+        Популярни гръцки ястия
+      </h2>
+
+      <div class="row">
+
+        <!-- CARD 1 -->
+
+        <div class="col-md-4">
+
+          <div class="box">
+
+            <div class="img-box">
+              <img src="images/moousaka.jpg" alt="">
+            </div>
+
+            <div class="detail-box">
+
+              <h5>
+                Мусака
+              </h5>
+
+              <p>
+                Традиционно гръцко ястие с патладжани,
+                кайма и сос бешамел.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="col-md-4">
+
+          <div class="box">
+
+            <div class="img-box">
+              <img src="images/souvlaki.jpg" alt="">
+            </div>
+
+            <div class="detail-box">
+
+              <h5>
+                Сувлаки
+              </h5>
+
+              <p>
+                Вкусни гръцки шишчета с месо,
+                подправки и пита.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="col-md-4">
+
+          <div class="box">
+
+            <div class="img-box">
+              <img src="images/baklava.jpg" alt="">
+            </div>
+
+            <div class="detail-box">
+
+              <h5>
+                Баклава
+              </h5>
+
+              <p>
+                Сладък десерт с кори,
+                орехи и меден сироп.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer_section">
+
+    <div class="container">
+
+      <p>
+        Гръцка кухня  2026
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+
+</body>
+
+</html>

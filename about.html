@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <title>Гръцки десерти</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!-- Font Awesome -->
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+  <style>
+
+    body{
+      background-color: #EAF4FF;
+      color: #002244;
+      font-family: Georgia;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* HERO */
+
+    .hero_area{
+      position: relative;
+      height: 50vh;
+      overflow: hidden;
+    }
+
+    .bg-box{
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    .bg-box img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(50%);
+    }
+
+    /* NAVBAR */
+
+    .header_section{
+      padding: 20px 0;
+    }
+
+    .navbar-brand span{
+      color: white;
+      font-size: 38px;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link{
+      color: white !important;
+      font-size: 18px;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link:hover{
+      color: #66b3ff !important;
+    }
+
+    /* TITLE */
+
+    .dessert_title{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 30vh;
+      text-align: center;
+    }
+
+    .dessert_title h1{
+      color: white;
+      font-size: 60px;
+      font-weight: bold;
+    }
+
+    .dessert_title p{
+      color: white;
+      font-size: 22px;
+      margin-top: 15px;
+    }
+
+    /* DESSERT SECTION */
+
+    .dessert_section{
+      padding: 80px 0;
+    }
+
+    .dessert-box{
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 40px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .dessert-box:hover{
+      transform: translateY(-8px);
+    }
+
+    .dessert-box img{
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .dessert-content{
+      padding: 30px;
+    }
+
+    .dessert-content h2{
+      color: #001933;
+      font-size: 38px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .dessert-content p{
+      color: #003366;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* FOOTER */
+
+    .footer_section{
+      background-color: #0066cc;
+      text-align: center;
+      padding: 25px 0;
+      margin-top: 40px;
+    }
+
+    .footer_section p{
+      color: white;
+      font-size: 18px;
+      margin: 0;
+    }
+
+    /* LINKS */
+
+    .bottom_links{
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .bottom_links a{
+      background-color: white;
+      padding: 12px 20px;
+      margin: 10px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #003366;
+      font-weight: bold;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .bottom_links a:hover{
+      background-color: #0066cc;
+      color: white;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <div class="hero_area">
+
+    <div class="bg-box">
+      <img src="images/greek.jpg" alt="">
+    </div>
+
+    <!-- HEADER -->
+
+    <header class="header_section">
+
+      <div class="container">
+
+        <nav class="navbar navbar-expand-lg">
+
+          <a class="navbar-brand" href="index.html">
+            <span>Гръцка кухня</span>
+          </a>
+
+          <div class="collapse navbar-collapse">
+
+            <ul class="navbar-nav ml-auto">
+
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Начало</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Ястия</a>
+              </li>
+
+              <li class="nav-item active">
+                <a class="nav-link" href="about.html">Десерти</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="book.html">Флаш карти</a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </nav>
+
+      </div>
+
+    </header>
+
+    <!-- TITLE -->
+
+    <section class="dessert_title">
+
+      <div>
+
+        <h1>
+          Гръцки десерти
+        </h1>
+
+        <p>
+          Традиционни сладки изкушения от Гърция
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- DESSERTS -->
+
+  <section class="dessert_section">
+
+    <div class="container">
+
+      <!-- BAKLAVA -->
+
+      <div class="dessert-box">
+
+        <div class="row align-items-center">
+
+          <div class="col-md-5">
+            <img src="images/baklava.jpg" alt="">
+          </div>
+
+          <div class="col-md-7">
+
+            <div class="dessert-content">
+
+              <h2>Баклава</h2>
+
+              <p>
+                <b>Продукти:</b>
+                кори, орехи, мед, захар, сироп
+              </p>
+
+              <p>
+                <b>Приготвяне:</b>
+                Корите се редят с орехи,
+                пекат се и се заливат със сироп.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- LUKUMADES -->
+
+      <div class="dessert-box">
+
+        <div class="row align-items-center">
+
+          <div class="col-md-5">
+            <img src="images/lukumades.jpg" alt="">
+          </div>
+
+          <div class="col-md-7">
+
+            <div class="dessert-content">
+
+              <h2>Лукумадес</h2>
+
+              <p>
+                <b>Продукти:</b>
+                брашно, мая, мед, олио
+              </p>
+
+              <p>
+                <b>Приготвяне:</b>
+                Малки топчета тесто се пържат
+                и се заливат с мед.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- GALAKTOBUREKO -->
+
+      <div class="dessert-box">
+
+        <div class="row align-items-center">
+
+          <div class="col-md-5">
+            <img src="images/galakbureko.jpg" alt="">
+          </div>
+
+          <div class="col-md-7">
+
+            <div class="dessert-content">
+
+              <h2>Галактобуреко</h2>
+
+              <p>
+                <b>Продукти:</b>
+                кори, мляко, яйца, захар, грис
+              </p>
+
+              <p>
+                <b>Приготвяне:</b>
+                Приготвя се млечен крем,
+                реди се с кори и се пече.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- KURABIE -->
+
+      <div class="dessert-box">
+
+        <div class="row align-items-center">
+
+          <div class="col-md-5">
+            <img src="images/kurabie.jpg" alt="">
+          </div>
+
+          <div class="col-md-7">
+
+            <div class="dessert-content">
+
+              <h2>Курабие</h2>
+
+              <p>
+                <b>Продукти:</b>
+                масло, брашно, захар, ядки
+              </p>
+
+              <p>
+                <b>Приготвяне:</b>
+                Оформят се сладки и
+                се поръсват с пудра захар.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- REVANI -->
+
+      <div class="dessert-box">
+
+        <div class="row align-items-center">
+
+          <div class="col-md-5">
+            <img src="images/revani.jpg" alt="">
+          </div>
+
+          <div class="col-md-7">
+
+            <div class="dessert-content">
+
+              <h2>Ревани</h2>
+
+              <p>
+                <b>Продукти:</b>
+                грис, яйца, захар, сироп
+              </p>
+
+              <p>
+                <b>Приготвяне:</b>
+                Пече се сладкиш от грис
+                и се залива със сироп.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- LINKS -->
+
+      <div class="bottom_links">
+
+        <a href="index.html">⬅ Начало</a>
+
+        <a href="menu.html">Ястия</a>
+
+        <a href="page3.html">Често задавани въпроси</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer_section">
+
+    <div class="container">
+
+      <p>
+        Гръцка кухня  2026
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+
+</body>
+
+</html>
